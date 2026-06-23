@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /hooppaa/castellon227 {
+      allow read, write: if true; // Reglas de prueba para obra. Luego endurecer con Firebase Auth.
+    }
+  }
+}
